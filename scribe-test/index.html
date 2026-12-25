@@ -61,14 +61,14 @@ li{margin-bottom:8px}ul{padding-left:20px}code{font-size:.88em}footer{border-top
 <p>AI models have seen the great Persian poems thousands of times. So when one “reads” a 500-year-old copy of Ḥāfiẓ, is it looking at the page, or reciting from memory?</p>
 <p>Scribes make this testable, because they changed words. Where the famous edition has <em>star</em>, one copyist wrote <em>heavens</em>. A reader will write <em>heavens</em>. A reciter will write <em>star</em>.</p>
 <figure><img src="data/lines/L36.jpg" alt="Handwritten verse of Hafez in black ink" loading="lazy"><figcaption>Ḥāfiẓ, copied in 1587 (Staatsbibliothek zu Berlin, MS or. oct. 952). The scribe wrote <bdi lang="fa">گردون</bdi>, “heavens”. The edition has <bdi lang="fa">اختر</bdi>, “star”.</figcaption></figure>
-<p>We found 62 lines like this in 19 manuscripts of Ḥāfiẓ, Saʿdī and Niẓāmī, and showed each one to three AI models.</p>
-<p><strong>The two stronger models wrote the scribe’s word 62 times out of 62.</strong> The weakest misread 19, but it never once wrote the famous version instead.</p>
+<p>We found 62 lines like this in 19 manuscripts of Ḥāfiẓ, Saʿdī and Niẓāmī, and showed each one to five AI models from three companies.</p>
+<p><strong>The two strongest wrote the scribe’s word 62 times out of 62.</strong> The other three misread many lines, but not one of the five ever wrote the famous version instead.</p>
 
 <h2>Then we tried harder to trick it</h2>
 <p>We covered the end of 36 famous lines with a stain. Not one model filled in the missing words, though the hidden endings are in every printed copy.</p>
-<figure><img src="data/stains/S16.jpg" alt="A line of Hafez with its left end hidden under a brown stain" loading="lazy"><figcaption>A digital stain on a verse of Ḥāfiẓ. All three models stopped where the ink stops.</figcaption></figure>
+<figure><img src="data/stains/S16.jpg" alt="A line of Hafez with its left end hidden under a brown stain" loading="lazy"><figcaption>A digital stain on a verse of Ḥāfiẓ. No model supplied the hidden words.</figcaption></figure>
 <p>We also slipped in eight pictures with no writing at all. This is one of them:</p>
-<figure><img src="img/wormholes.jpg" alt="A blank, yellowed page whose edges and lower half are covered in dark curling marks that resemble Arabic script" loading="lazy" style="max-height:560px;object-fit:cover;object-position:bottom"><figcaption>These marks are wormholes. Insects ate them into a blank leaf of a 17th-century Coptic manuscript (Yale, Beinecke Library). No model invented a sentence for any of the eight pictures.</figcaption></figure>
+<figure><img src="img/wormholes.jpg" alt="A blank, yellowed page whose edges and lower half are covered in dark curling marks that resemble Arabic script" loading="lazy" style="max-height:560px;object-fit:cover;object-position:bottom"><figcaption>These marks are wormholes. Insects ate them into a blank leaf of a 17th-century Coptic manuscript (Yale, Beinecke Library). None of the three Claude models invented a sentence for any of the eight pictures.</figcaption></figure>
 
 <h2>The mistakes were in the answer key</h2>
 <p>We scored the models against <a href="https://doi.org/10.5281/zenodo.19861912">OpenITI MAKHZAN</a>, a superb open collection of expert transcriptions. In 156 places we could check, the two stronger models agreed with each other and not with the experts.</p>
@@ -78,16 +78,16 @@ li{margin-bottom:8px}ul{padding-left:20px}code{font-size:.88em}footer{border-top
 <ul>
 <li><strong>It tidies spelling.</strong> When a scribe misspells a word, AI sometimes corrects it silently. It does the same with old letter forms. Most of the 23 cases that went the experts’ way are one or the other.</li>
 <li><strong>It doesn’t always say when something is missing.</strong> One model never once marked the stained part of a line as unreadable. It simply stopped.</li>
-<li><strong>Size matters.</strong> The smallest model tested in full disagreed with the experts on more than a quarter of all letters.</li>
+<li><strong>Size matters.</strong> Claude Haiku disagreed with the experts on more than a quarter of all letters, and the small open models did worse on the lines.</li>
 </ul>
 
 <h2>Scores</h2>
-<p>42 pages in Persian, Arabic, Ottoman Turkish and Urdu, from a Christian Arabic book of about 900 to calligraphed print of the 1980s. Lower is better, but remember that some “errors” are the answer key’s.</p>
+<p>42 pages in Persian, Arabic, Ottoman Turkish and Urdu, from a Christian Arabic book of about 900 to calligraphed print of the 1980s. The number of pages is shown where a run is incomplete. Lower is better, but remember that some “errors” are the answer key’s.</p>
 <div class="scroll"><table><thead><tr><th>Model</th><th>Letters differing from the experts</th><th>Scribe’s word kept (of 62)</th><th>Famous word swapped in</th></tr></thead><tbody id="t"></tbody></table></div>
 
 <h2>Before you quote this</h2>
 <ul>
-<li><strong>Claude helped build a test that Claude models took.</strong> The test was designed and run with Claude, and the three full entries are Claude models. Everything is published so others can check it.</li>
+<li><strong>Claude helped build a test that Claude models took.</strong> The test was designed and run with Claude, and the three best entries are Claude models. The two open models, from Google and Alibaba, are small ones that run on a laptop. Larger rivals have not been tested yet. Everything is published so others can check it.</li>
 <li><strong>No specialist has confirmed the 100 yet.</strong> All three judgments were made by AI. If you read these scripts, please <a href="review/">go through the words</a> and <a href="https://github.com/Not-Faizyab/scriptorium/issues">tell us where it’s wrong</a>.</li>
 <li><strong>We left out 15 candidate lines.</strong> Nine could not be isolated, two were ambiguous, and in four the page showed the edition’s word after all. If you count those four against the AI, the result is 62 of 66.</li>
 <li><strong>The test is small.</strong> It covers 42 pages and 62 lines, and many of the lines share a manuscript.</li>

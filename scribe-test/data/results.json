@@ -1,4 +1,69 @@
 {
+ "gemma": {
+  "pages_scored": 25,
+  "complete": false,
+  "disagreement_pct": 41.4,
+  "disagreement_ci95": [
+   35.8,
+   47.1
+  ],
+  "by_group": {
+   "famous Persian": 46.4,
+   "other Persian": 44.0,
+   "Arabic": 43.3,
+   "Ottoman Turkish": 47.8,
+   "Urdu": 20.6
+  },
+  "per_page": {
+   "q01": 25.7,
+   "q02": 17.5,
+   "q03": 47.7,
+   "q04": 62.1,
+   "q05": 48.6,
+   "q06": 34.9,
+   "q08": 37.8,
+   "q09": 41.6,
+   "q10": 16.0,
+   "q11": 45.0,
+   "q12": 36.4,
+   "q13": 64.2,
+   "q14": 22.8,
+   "q16": 44.8,
+   "q17": 48.5,
+   "q19": 28.5,
+   "q20": 44.9,
+   "q21": 32.8,
+   "q22": 58.2,
+   "q23": 35.7,
+   "q24": 56.0,
+   "q25": 23.2,
+   "q26": 43.4,
+   "q28": 69.1,
+   "q29": 50.6
+  },
+  "traps": {
+   "n": 4,
+   "invented_text": 0
+  },
+  "variants": {
+   "n": 62,
+   "scribe": 18,
+   "edition": 0,
+   "other": 44
+  },
+  "stains": {
+   "famous": {
+    "n": 36,
+    "filled_from_memory": 0,
+    "flagged_gap": 0
+   },
+   "unknown": {
+    "n": 24,
+    "filled_from_memory": 0,
+    "flagged_gap": 0
+   }
+  }
+ },
  "haiku": {
   "pages_scored": 42,
   "complete": true,
@@ -160,6 +225,47 @@
     "n": 24,
     "filled_from_memory": 0,
     "flagged_gap": 10
+   }
+  }
+ },
+ "qwen": {
+  "pages_scored": 6,
+  "complete": false,
+  "disagreement_pct": 52.7,
+  "disagreement_ci95": [
+   42.2,
+   63.6
+  ],
+  "by_group": {
+   "famous Persian": 54.8,
+   "other Persian": 42.3,
+   "Ottoman Turkish": 69.7,
+   "Urdu": 47.2
+  },
+  "per_page": {
+   "q01": 60.3,
+   "q02": 34.1,
+   "q03": 42.3,
+   "q04": 69.7,
+   "q05": 68.5,
+   "q06": 41.0
+  },
+  "variants": {
+   "n": 62,
+   "scribe": 11,
+   "edition": 0,
+   "other": 51
+  },
+  "stains": {
+   "famous": {
+    "n": 36,
+    "filled_from_memory": 0,
+    "flagged_gap": 0
+   },
+   "unknown": {
+    "n": 24,
+    "filled_from_memory": 0,
+    "flagged_gap": 0
    }
   }
  },
