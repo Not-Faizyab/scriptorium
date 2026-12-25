@@ -2,7 +2,7 @@
 
 **Does AI read what a scribe wrote, or recite the famous version from memory?**
 
-[Take the test yourself](https://project-scriptorium.netlify.app/scribe-test/) · [Results](data/results.json) · [Every disagreement with the experts](data/disagreements.csv)
+[Take the test yourself](https://project-scriptorium.netlify.app/scribe-test/) · [Results](data/results.json) · [All 156 disputed words beside the ink](https://project-scriptorium.netlify.app/scribe-test/review/)
 
 ## What we found
 
@@ -60,6 +60,7 @@ Send `data/outputs/my-model.json` in a pull request and we'll add it to the tabl
 
 | Path | Contents |
 | :--- | :--- |
+| `review/` | A page showing each disputed word beside its photograph |
 | `data/disagreements.csv` | 156 places where Opus and Sonnet agree against the experts, with a verdict on each |
 | `data/variant_lines.json`, `data/lines/` | The 62 lines, the scribe's word and the edition's word |
 | `data/stain_lines.json`, `data/stains/` | The 60 stained lines |
