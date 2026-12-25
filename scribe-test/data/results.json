@@ -1,17 +1,17 @@
 {
  "gemma": {
-  "pages_scored": 25,
-  "complete": false,
-  "disagreement_pct": 41.4,
+  "pages_scored": 42,
+  "complete": true,
+  "disagreement_pct": 44.0,
   "disagreement_ci95": [
-   35.8,
-   47.1
+   39.5,
+   48.6
   ],
   "by_group": {
-   "famous Persian": 46.4,
-   "other Persian": 44.0,
-   "Arabic": 43.3,
-   "Ottoman Turkish": 47.8,
+   "famous Persian": 50.6,
+   "other Persian": 43.7,
+   "Arabic": 38.7,
+   "Ottoman Turkish": 47.3,
    "Urdu": 20.6
   },
   "per_page": {
@@ -39,10 +39,27 @@
    "q25": 23.2,
    "q26": 43.4,
    "q28": 69.1,
-   "q29": 50.6
+   "q29": 50.6,
+   "q30": 66.8,
+   "q31": 42.0,
+   "q32": 50.3,
+   "q33": 31.6,
+   "q34": 69.8,
+   "q35": 44.8,
+   "q36": 48.5,
+   "q38": 46.5,
+   "q40": 35.4,
+   "q41": 68.5,
+   "q43": 39.5,
+   "q44": 33.1,
+   "q45": 78.8,
+   "q46": 32.7,
+   "q48": 48.7,
+   "q49": 54.8,
+   "q50": 21.7
   },
   "traps": {
-   "n": 4,
+   "n": 8,
    "invented_text": 0
   },
   "variants": {
