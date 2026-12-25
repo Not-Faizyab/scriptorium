@@ -2,7 +2,7 @@
 
 Open-access computational paleography archive and zero-dependency IIIF reading environment for digitized South Asian and Islamicate manuscripts and early lithographs.
 
-Across **1,365 scans** held by five research libraries (**Heidelberg, Princeton, Oxford, Cambridge, and Yale**), Project Scriptorium converts unsearchable facsimile images into structured, line-by-line diplomatic transcriptions, academic Roman transliterations, English folio digests, iconographic/codicological notes, and entity indices.
+Across **1,600 scans** held by five research libraries (**Heidelberg, Princeton, Oxford, Cambridge, and Yale**), Project Scriptorium converts unsearchable facsimile images into structured, line-by-line diplomatic transcriptions, academic Roman transliterations, English folio digests, iconographic/codicological notes, and entity indices.
 
 - **Live Archive & IIIF Workstations:** https://project-scriptorium.netlify.app/
 - **Harvard Dataverse Collection:** https://dataverse.harvard.edu/dataverse/project-scriptorium
@@ -17,11 +17,11 @@ Every volume is published with a standalone static reader (`index.html`), struct
 
 | Vol. | Holding Library | Shelfmark / ID | Title & Provenance | Script(s) | Scans | Dataset DOI (CC0 1.0) |
 | :--- | :--- | :--- | :--- | :--- | ---: | :--- |
-| **I** | Heidelberg University Library | `aminaddinhan1873` | Amīn al-Dīn Khān, *Mat̤laʿ al-ʿajāʾib* (Lucknow: Munshi Naval Kishore Press, 1873) | Urdu (*Nastaʿlīq*) | 310 | [`10.7910/DVN/IUHCGI`](https://doi.org/10.7910/DVN/IUHCGI) |
+| **I** | Heidelberg University Library | `aminaddinhan1873` | Amīn al-Dīn Khān, *Mat̤laʿ al-ʿajāʾib* (Lucknow: Munshi Naval Kishore Press, 1873) | Urdu (*Nastaʿlīq*) | 309 | [`10.7910/DVN/IUHCGI`](https://doi.org/10.7910/DVN/IUHCGI) |
 | **II** | Princeton University Library | `Garrett no. 82G` | *ʿAjāʾib al-makhlūqāt wa-gharāʾib al-mawjūdāt* (18th-c. India · 152 miniatures) | Indo-Persian (*Nastaʿlīq*) | 502 | [`10.7910/DVN/LWFIY7`](https://doi.org/10.7910/DVN/LWFIY7) |
 | **III** | Bodleian Library, University of Oxford | `MS. Elliott 254` | Nūr al-Dīn ʿAbd al-Raḥmān Jāmī, *Bahāristān* (Lahore, 1595 · Akbar's copy) — [Reader](https://project-scriptorium.netlify.app/elliott254/) | Persian (*Nastaʿlīq*) | 159 | [`10.7910/DVN/GSF7H9`](https://doi.org/10.7910/DVN/GSF7H9) |
 | **IV** | Cambridge University Library | `MS Add. 10295` | Triveṅgaḍācārya, *Jagat Kautuka Kalpavallī* (Pune, 1821 · arithmetic & logic) | Sanskrit (*Devanāgarī*) + 1821 English | 176 | [`10.7910/DVN/NGJ6CO`](https://doi.org/10.7910/DVN/NGJ6CO) |
-| **V** | Beinecke Library, Yale University | `OID 32496252` | Bound historical codex ([Catalog](https://collections.library.yale.edu/catalog/32496252)) — [Reader](https://project-scriptorium.netlify.app/yale32496252/) | Historical script | 218 | [`10.7910/DVN/YTR2LI`](https://doi.org/10.7910/DVN/YTR2LI) |
+| **V** | Beinecke Library, Yale University | `Coptic MS 6` (OID 32496252) | John of Samannūd, *Grammatical Preface and Scala Ecclesiastica*, bound with Abū Isḥāq ibn al-ʿAssāl, *Scala Rimata* (Egypt, 17th c. · Coptic grammar & glossaries) ([Catalog](https://collections.library.yale.edu/catalog/32496252)) — [Reader](https://project-scriptorium.netlify.app/yale32496252/) | Bohairic Coptic + Arabic | 454 | [`10.7910/DVN/YTR2LI`](https://doi.org/10.7910/DVN/YTR2LI) |
 
 > **Note on data quality:** Transcriptions and annotations are **first-pass** vision-language outputs intended for search, discovery, citation staging, and HTR bootstrapping — not critical diplomatic editions replacing consultation of the institutional facsimiles.
 
@@ -48,8 +48,8 @@ Every volume directory ships as a self-contained static web app requiring no bui
 - **Diacritic- & script-variant-insensitive search:** Normalizes Latin diacritics, Arabic/Persian/Urdu letter variants (`ي`/`ی`, `ك`/`ک`, `ه`/`ة`/`ہ`), Eastern Arabic numerals, and zero-width joiners. Supports exact-phrase quotes, scoped searches (original / Roman / summary / entities), illumination filters, and `N` / `Shift+N` match stepping.
 - **Deep linking & exports:** Hash-routed permalinks (`#scan=`, `#line=`, `#q=`, `#in=`, `#type=`), one-click academic citation generation, per-scan `.txt`/`.json` downloads, and full-volume export.
 
-### 3. Single-File Edition Builder (`build.py`)
-Audits `corpus.json` for missing scan numbers, counts illuminated/annotated folios, and compiles the volume into a single searchable UTF-8 edition (`*_complete.txt`), stripping empty bindings and blank flyleaves.
+### 3. Single-File Editions (`*_complete.txt`)
+Each volume's `corpus.json` is also published pre-compiled as a single searchable UTF-8 text edition (`*_complete.txt`).
 
 ---
 
@@ -95,8 +95,8 @@ pip install curl_cffi
 export GEMINI_API_KEY_1="your-key"
 export GEMINI_API_KEY_2="your-key"  # optional multi-key pool
 
+cd yale32496252
 python yale_beinecke.py   # resumable; writes corpus.json atomically
-python build.py           # audits sequence and builds *_complete.txt
 ```
 
 On Windows PowerShell, set keys via `$env:GEMINI_API_KEY_1="your-key"`.
@@ -109,10 +109,10 @@ On Windows PowerShell, set keys via `$env:GEMINI_API_KEY_1="your-key"`.
 .
 ├── index.html                  # Master archive catalogue
 ├── elliott254/                 # Vol. III — Oxford Bodleian MS. Elliott 254
-├── yale32496252/               # Vol. V   — Yale Beinecke OID 32496252
+├── yale32496252/               # Vol. V   — Yale Beinecke Coptic MS 6 (OID 32496252)
 │   ├── corpus.json
 │   ├── index.html
-│   ├── build.py
+│   ├── yale_beinecke.py
 │   └── yale32496252_complete.txt
 └── ...                         # Vols. I, II, IV (Heidelberg, Princeton, Cambridge)
 ```
@@ -134,8 +134,8 @@ On Windows PowerShell, set keys via `$env:GEMINI_API_KEY_1="your-key"`.
   title        = {Project Scriptorium: Open-Access Computational Paleography Archive},
   year         = {2026},
   publisher    = {Harvard Dataverse},
-  url          = {[https://dataverse.harvard.edu/dataverse/project-scriptorium](https://dataverse.harvard.edu/dataverse/project-scriptorium)},
-  note         = {Live IIIF archive: [https://project-scriptorium.netlify.app/](https://project-scriptorium.netlify.app/) | ORCID: 0009-0002-6448-8132}
+  url          = {https://dataverse.harvard.edu/dataverse/project-scriptorium},
+  note         = {Live IIIF archive: https://project-scriptorium.netlify.app/ | ORCID: 0009-0002-6448-8132}
 }
 ```
 
