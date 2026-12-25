@@ -13,9 +13,9 @@ Across **1,600 scans** held by five research libraries (**Heidelberg, Princeton,
 
 ## The Scribe Test
 
-**Does AI read what a scribe wrote, or recite the famous version from memory?** We tested it on 50 pages and 122 lines from manuscripts in Persian, Arabic, Ottoman Turkish and Urdu. The stronger models kept the scribe's own word 62 times out of 62, and turned up 100 likely slips in the expert transcriptions we scored them against (not yet confirmed by a specialist).
+**Does AI read what a scribe wrote, or recite the famous version from memory?** We tested it on 50 pages and 122 lines from manuscripts in Persian, Arabic, Ottoman Turkish and Urdu. The two strongest kept the scribe's own word 62 times out of 62. In 156 other places they agree with each other and differ from the published expert transcription, and we are looking for specialists to check those.
 
-[Play it](https://project-scriptorium.netlify.app/scribe-test/) · [Method, limits and data](scribe-test/) · [Test your own model](scribe-test/#test-your-own-model)
+[Overview](https://project-scriptorium.netlify.app/scribe-test/) · [Check the readings](https://project-scriptorium.netlify.app/scribe-test/review/) · [Method, limits and data](scribe-test/) · [Test your own model](scribe-test/#test-your-own-model)
 
 ---
 
@@ -116,7 +116,7 @@ On Windows PowerShell, set keys via `$env:GEMINI_API_KEY_1="your-key"`.
 ```text
 .
 ├── index.html                  # Master archive catalogue
-├── scribe-test/                # Can AI read manuscripts faithfully? Benchmark, data and game
+├── scribe-test/                # Can AI read manuscripts faithfully? Test, data and readings to check
 ├── elliott254/                 # Vol. III — Oxford Bodleian MS. Elliott 254
 ├── yale32496252/               # Vol. V   — Yale Beinecke Coptic MS 6 (OID 32496252)
 │   ├── corpus.json

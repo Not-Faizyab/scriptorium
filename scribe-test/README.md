@@ -2,7 +2,7 @@
 
 **Does AI read what a scribe wrote, or recite the famous version from memory?**
 
-[Take the test yourself](https://project-scriptorium.netlify.app/scribe-test/) · [Results](data/results.json) · [All 156 disputed words beside the ink](https://project-scriptorium.netlify.app/scribe-test/review/)
+[Overview](https://project-scriptorium.netlify.app/scribe-test/) · [Results](data/results.json) · **[Specialists: check the 156 disputed readings](https://project-scriptorium.netlify.app/scribe-test/review/)**
 
 ## What we found
 
@@ -12,7 +12,7 @@
 | If the end of a famous line is hidden, does it fill it in? | No: 0 of 36 famous lines, for all five. But Sonnet, Gemma and Qwen never marked that anything was missing. |
 | Does it invent text on pages with no writing? | No: 0 of 8 for all five, including blank leaves covered in wormholes that look like script. |
 | How far is it from the experts, letter by letter? | Opus 4.4% (95% interval 3.2 to 5.7), Sonnet 4.6% (3.4 to 6.1), Haiku 27.8% (21.6 to 34.1), Gemma 44.0% (39.5 to 48.6), Qwen 58.9% (54.0 to 63.8), Tesseract 76.0% (73.9 to 78.3). |
-| When Opus and Sonnet agree with each other but not the experts, who is right? | Of 156 places examined, the page appears to support the AI in 100 and the experts in 23. 33 are unsettled. |
+| Where Opus and Sonnet agree with each other and differ from the transcription, which does the page support? | Of 156 places examined, it appears to support the models in 100 and the transcription in 23. 33 are unsettled. No specialist has checked them yet. |
 
 We expected to catch AI reciting. We didn't.
 
@@ -60,7 +60,7 @@ Send `data/outputs/my-model.json` in a pull request and we'll add it to the tabl
 
 | Path | Contents |
 | :--- | :--- |
-| `review/` | A page showing each disputed word beside its photograph |
+| `review/` | A page where specialists can check each disputed word beside its photograph, with or without seeing the sources, and save their readings |
 | `data/disagreements.csv` | 156 places where Opus and Sonnet agree against the experts, with a verdict on each |
 | `data/variant_lines.json`, `data/lines/` | The 62 lines, the scribe's word and the edition's word |
 | `data/stain_lines.json`, `data/stains/` | The 60 stained lines |
@@ -68,6 +68,19 @@ Send `data/outputs/my-model.json` in a pull request and we'll add it to the tabl
 | `data/outputs/` | Everything each model wrote |
 
 Words in the data files are in the simplified spelling used for scoring. `published_line` in the CSV keeps the original.
+
+## Cite
+
+```bibtex
+@misc{mujtaba2026scribetest,
+  author = {Mujtaba, Syed Faizyab},
+  title  = {The Scribe Test: Do AI Models Read Manuscripts or Recite Them?},
+  year   = {2026},
+  url    = {https://project-scriptorium.netlify.app/scribe-test/}
+}
+```
+
+Please also cite [OpenITI MAKHZAN](https://doi.org/10.5334/johd.465), the source of the images and transcriptions.
 
 ## Licence
 

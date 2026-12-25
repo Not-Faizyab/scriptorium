@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this archive, please cite it as below."
+title: "Project Scriptorium"
+type: dataset
+authors:
+  - family-names: Mujtaba
+    given-names: Syed Faizyab
+    orcid: "https://orcid.org/0009-0002-6448-8132"
+date-released: 2026-12-25
+url: "https://project-scriptorium.netlify.app/"
+repository-code: "https://github.com/Not-Faizyab/scriptorium"
