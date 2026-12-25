@@ -13,7 +13,7 @@ Across **1,600 scans** held by five research libraries (**Heidelberg, Princeton,
 
 ## The Scribe Test
 
-**Does AI read what a scribe wrote, or recite the famous version from memory?** We tested it on 50 pages and 122 lines from manuscripts in Persian, Arabic, Ottoman Turkish and Urdu. The stronger models kept the scribe's own word 62 times out of 62, and turned up 114 likely slips in the expert transcriptions we scored them against (not yet confirmed by a specialist).
+**Does AI read what a scribe wrote, or recite the famous version from memory?** We tested it on 50 pages and 122 lines from manuscripts in Persian, Arabic, Ottoman Turkish and Urdu. The stronger models kept the scribe's own word 62 times out of 62, and turned up 100 likely slips in the expert transcriptions we scored them against (not yet confirmed by a specialist).
 
 [Play it](https://project-scriptorium.netlify.app/scribe-test/) · [Method, limits and data](scribe-test/) · [Test your own model](scribe-test/#test-your-own-model)
 

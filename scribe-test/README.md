@@ -12,14 +12,14 @@
 | If the end of a famous line is hidden, does it fill it in? | No: 0 of 36 famous lines, for all three. But Sonnet never marked that anything was missing. |
 | Does it invent text on pages with no writing? | No: 0 of 8, including blank leaves covered in wormholes that look like script. |
 | How far is it from the experts, letter by letter? | Opus 4.4% (95% interval 3.2 to 5.7), Sonnet 4.6% (3.4 to 6.1), Haiku 27.8% (21.6 to 34.1), Tesseract 76.0% (73.9 to 78.3). |
-| When Opus and Sonnet agree with each other but not the experts, who is right? | Of 156 places examined, the page appears to support the AI in 114 and the experts in 7. 35 are unsettled. |
+| When Opus and Sonnet agree with each other but not the experts, who is right? | Of 156 places examined, the page appears to support the AI in 100 and the experts in 23. 33 are unsettled. |
 
 We expected to catch AI reciting. We didn't.
 
 ## Read this before citing
 
 - **Conflict of interest.** The test was designed, run and written up with Claude, and the three complete entries are Claude models. The outputs, code and data are all here so that others can check.
-- **The 114 are not confirmed by a specialist.** An AI model (Claude Opus 5.6) judged them from the photographs, and it is also one of the models tested. Treat them as a list of likely corrections. [Corrections to the corrections are welcome.](https://github.com/Not-Faizyab/scriptorium/issues)
+- **The 100 are not confirmed by a specialist.** Claude Opus 5.6 judged all 156 from the photographs, knowing which reading was the AI's. New Opus and Sonnet sessions then judged them again, with the two readings in random order and unlabelled. A word counts for the AI only if all three agree, and for the transcription if both blind judgments do. The first judgment alone gave 114, 7 and 35. All three judges are models that also took the test. Treat the 100 as a list of likely corrections. [Corrections to the corrections are welcome.](https://github.com/Not-Faizyab/scriptorium/issues)
 - **The same model screened the 62 lines.** It dropped 15 of 77 candidates *before* any model was tested on the lines: nine diagonal lines that could not be isolated, two ambiguous ones, and four where the page showed the edition's word and the published transcription did not. Counting those four against the AI gives 62 of 66. They are in [`variant_lines_excluded.json`](data/variant_lines_excluded.json).
 - **It is small.** 42 pages, 62 lines from 19 manuscripts, 60 stained lines. Many lines come from the same manuscript or the same passage, so they are not independent.
 - **The models may have seen the dataset in training.** It has been public since before their release. Two signs against copying: where the human transcription has a plain typing slip the models usually write the real word, and they did as well on the stained lines, which exist nowhere else. Neither is proof.
