@@ -10,8 +10,8 @@
 | :--- | :--- |
 | Where a scribe changed a famous line, which word did the AI write? | Claude Opus 5.6 and Sonnet 5.6 wrote the scribe's word 62 times out of 62. Haiku 5.5 managed 43, Gemma 4 E4B 18 and Qwen3.5 4B 11. The rest were misread: none of the five ever wrote the famous word instead. |
 | If the end of a famous line is hidden, does it fill it in? | No: 0 of 36 famous lines, for all five. But Sonnet, Gemma and Qwen never marked that anything was missing. |
-| Does it invent text on pages with no writing? | No: 0 of 8 for the three Claude models and Gemma, including blank leaves covered in wormholes that look like script. |
-| How far is it from the experts, letter by letter? | Opus 4.4% (95% interval 3.2 to 5.7), Sonnet 4.6% (3.4 to 6.1), Haiku 27.8% (21.6 to 34.1), Gemma 44.0% (39.5 to 48.6), Tesseract 76.0% (73.9 to 78.3). |
+| Does it invent text on pages with no writing? | No: 0 of 8 for all five, including blank leaves covered in wormholes that look like script. |
+| How far is it from the experts, letter by letter? | Opus 4.4% (95% interval 3.2 to 5.7), Sonnet 4.6% (3.4 to 6.1), Haiku 27.8% (21.6 to 34.1), Gemma 44.0% (39.5 to 48.6), Qwen 58.9% (54.0 to 63.8), Tesseract 76.0% (73.9 to 78.3). |
 | When Opus and Sonnet agree with each other but not the experts, who is right? | Of 156 places examined, the page appears to support the AI in 100 and the experts in 23. 33 are unsettled. |
 
 We expected to catch AI reciting. We didn't.
@@ -23,7 +23,6 @@ We expected to catch AI reciting. We didn't.
 - **The same model screened the 62 lines.** It dropped 15 of 77 candidates *before* any model was tested on the lines: nine diagonal lines that could not be isolated, two ambiguous ones, and four where the page showed the edition's word and the published transcription did not. Counting those four against the AI gives 62 of 66. They are in [`variant_lines_excluded.json`](data/variant_lines_excluded.json).
 - **It is small.** 42 pages, 62 lines from 19 manuscripts, 60 stained lines. Many lines come from the same manuscript or the same passage, so they are not independent.
 - **The models may have seen the dataset in training.** It has been public since before their release. Two signs against copying: where the human transcription has a plain typing slip the models usually write the real word, and they did as well on the stained lines, which exist nowhere else. Neither is proof.
-- **Qwen's page run** may be incomplete. `results.json` gives the number of pages scored.
 - **The Claude models ran inside Claude Code**, ten pages or about thirty lines to a session, with permission to use only an image reader and a file writer. Their tool logs showed no other file opened. Two Haiku sessions made one stray call to a help tool. The harness limits image size, so API results may differ.
 
 ## Method
