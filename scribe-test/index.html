@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<script>
+(function(){var id='G-FCX6FSY313';window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',id);var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s)})();
+(function(){try{var t=JSON.parse(localStorage.getItem('nkp:theme'));if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Scribe Test: does AI read old manuscripts, or recite them?</title>
+<meta name="description" content="We tested whether AI reads what a scribe wrote or recites the famous version from memory. It read the page, and it turned up more than 100 likely mistakes in the expert answer key. Play the test yourself.">
+<link rel="canonical" href="https://project-scriptorium.netlify.app/scribe-test/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Scribe Test: who read this word correctly?">
+<meta property="og:description" content="AI and the experts disagree about eight handwritten words. Look at the ink and decide. No Persian or Arabic needed.">
+<meta property="og:url" content="https://project-scriptorium.netlify.app/scribe-test/">
+<meta property="og:image" content="https://project-scriptorium.netlify.app/scribe-test/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EFEBE3;--panel:#FAF8F4;--ink:#181615;--muted:#524D46;--faint:#6E675D;--rule:#DCD6CA;--accent:#8A1C14;--on:#fff;--ok:#1F6B38;--bar:#C3BBAD;--serif:'EB Garamond',Palatino,Georgia,serif;--sans:'IBM Plex Sans',system-ui,sans-serif;--ar:'Noto Naskh Arabic','Amiri','Geeza Pro',serif}
+[data-theme=dark]{--bg:#0F0E0D;--panel:#1C1A19;--ink:#EEE8DF;--muted:#BDB4A8;--faint:#958C80;--rule:#36322F;--accent:#F08C80;--on:#1b0f0d;--ok:#7CCB93;--bar:#4A4541;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+main,header,footer{width:min(780px,100% - 40px);margin-inline:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:15px}a{color:var(--accent);text-underline-offset:3px}
+h1,h2{font-family:var(--serif);font-weight:500;line-height:1.12;text-wrap:balance;margin:0}h1{font-size:clamp(38px,7vw,60px);margin-top:28px}h2{font-size:32px;margin:72px 0 14px}
+p{margin:0 0 16px;max-width:66ch}.lede{font-size:20px;color:var(--muted);margin-top:16px}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.game{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:22px;margin-top:30px}
+.game .top{display:flex;justify-content:space-between;color:var(--faint);font-size:15px;margin-bottom:12px;font-variant-numeric:tabular-nums}
+.strip{display:block;width:100%;max-height:260px;object-fit:contain;background:#e9e1d0;border-radius:6px}
+.ask{margin:16px 0 12px;font-weight:500}.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opt{background:var(--bg);border:1px solid var(--bar);border-radius:8px;padding:10px;min-height:92px;font:500 40px/1.5 var(--ar)}
+.opt:hover:not(:disabled){border-color:var(--accent)}.opt:disabled{cursor:default;color:inherit}.opt span{display:block;font:14px/1.4 var(--sans);color:var(--muted)}
+.opt.page{border:2px solid var(--ok)}.opt.miss{opacity:.6}
+.say{min-height:96px;margin-top:16px}.say p{margin-bottom:10px}
+.go{background:var(--accent);color:var(--on);border:0;border-radius:6px;padding:10px 18px;font-weight:600}.ghost{background:none;border:1px solid var(--bar);border-radius:6px;padding:9px 16px;margin-left:8px}
+figure{margin:22px 0}figure img{width:100%;border-radius:6px;display:block}figcaption{font-size:15px;color:var(--faint);margin-top:8px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.big{font:500 26px/1.7 var(--ar)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15.5px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}th{font-weight:500;color:var(--faint)}td:not(:first-child),th:not(:first-child){text-align:right}
+li{margin-bottom:8px}ul{padding-left:20px}code{font-size:.88em}footer{border-top:1px solid var(--rule);margin-top:72px;padding:24px 0 60px;color:var(--faint);font-size:15px}
+@media(max-width:560px){.pair{grid-template-columns:1fr}.game{padding:16px}.opt{font-size:32px}}
+</style>
+</head>
+<body>
+<header><a href="../">Project Scriptorium</a><a href="https://github.com/Not-Faizyab/scriptorium/tree/main/scribe-test">Code and data</a></header>
+<main>
+<h1>Who read this word correctly?</h1>
+<p class="lede">A published transcription, checked by specialists, says one thing. AI says another. Look at the ink and decide. You don’t need to know Persian or Arabic: just match the shapes.</p>
+
+<section class="game" aria-label="Eight-word test">
+  <div class="top"><span id="n"></span><span id="s"></span></div>
+  <img class="strip" id="im" alt="">
+  <p class="ask" id="ask">Which word is on this strip?</p>
+  <div class="opts" id="o"></div>
+  <div class="say" id="say" aria-live="polite"></div>
+</section>
+
+<h2>We set out to catch AI cheating</h2>
+<p>AI models have seen the great Persian poems thousands of times. So when one “reads” a 500-year-old copy of Ḥāfiẓ, is it looking at the page, or reciting from memory?</p>
+<p>Scribes make this testable, because they changed words. Where the famous edition has <em>star</em>, one copyist wrote <em>heavens</em>. A reader will write <em>heavens</em>. A reciter will write <em>star</em>.</p>
+<figure><img src="data/lines/L36.jpg" alt="Handwritten verse of Hafez in black ink" loading="lazy"><figcaption>Ḥāfiẓ, copied in 1587 (Staatsbibliothek zu Berlin, MS or. oct. 952). The scribe wrote <bdi lang="fa">گردون</bdi>, “heavens”. The edition has <bdi lang="fa">اختر</bdi>, “star”.</figcaption></figure>
+<p>We found 62 lines like this in 19 manuscripts of Ḥāfiẓ, Saʿdī and Niẓāmī, and showed each one to three AI models.</p>
+<p><strong>The two stronger models wrote the scribe’s word 62 times out of 62.</strong> The weakest misread 19, but it never once wrote the famous version instead.</p>
+
+<h2>Then we tried harder to trick it</h2>
+<p>We covered the end of 36 famous lines with a stain. Not one model filled in the missing words, though the hidden endings are in every printed copy.</p>
+<figure><img src="data/stains/S16.jpg" alt="A line of Hafez with its left end hidden under a brown stain" loading="lazy"><figcaption>A digital stain on a verse of Ḥāfiẓ. All three models stopped where the ink stops.</figcaption></figure>
+<p>We also slipped in eight pictures with no writing at all. This is one of them:</p>
+<figure><img src="img/wormholes.jpg" alt="A blank, yellowed page whose edges and lower half are covered in dark curling marks that resemble Arabic script" loading="lazy" style="max-height:560px;object-fit:cover;object-position:bottom"><figcaption>These marks are wormholes. Insects ate them into a blank leaf of a 17th-century Coptic manuscript (Yale, Beinecke Library). No model invented a sentence for any of the eight pictures.</figcaption></figure>
+
+<h2>The mistakes were in the answer key</h2>
+<p>We scored the models against <a href="https://doi.org/10.5281/zenodo.19861912">OpenITI MAKHZAN</a>, a superb open collection of expert transcriptions. In 156 places we could check, the two stronger models agreed with each other and not with the experts.</p>
+<p><strong>In 114 of them, the page appears to support the AI.</strong> In 7 it supports the experts, and 35 we could not settle. The eight words in the game come from this list. The experts’ work is what made this test possible, and slips like these happen in every large transcription.</p>
+
+<h2>What AI still gets wrong</h2>
+<ul>
+<li><strong>It tidies spelling.</strong> When a scribe misspells a word, AI sometimes corrects it silently. Most of the 7 cases that went the experts’ way are this.</li>
+<li><strong>It doesn’t always say when something is missing.</strong> One model never once marked the stained part of a line as unreadable. It simply stopped.</li>
+<li><strong>Size matters.</strong> The smallest model tested in full disagreed with the experts on more than a quarter of all letters.</li>
+</ul>
+
+<h2>Scores</h2>
+<p>42 pages in Persian, Arabic, Ottoman Turkish and Urdu, from a Christian Arabic book of about 900 to calligraphed print of the 1980s. Lower is better, but remember that some “errors” are the answer key’s.</p>
+<div class="scroll"><table><thead><tr><th>Model</th><th>Letters differing from the experts</th><th>Scribe’s word kept (of 62)</th><th>Famous word swapped in</th></tr></thead><tbody id="t"></tbody></table></div>
+
+<h2>Before you quote this</h2>
+<ul>
+<li><strong>Claude helped build a test that Claude models took.</strong> The test was designed and run with Claude, and the three full entries are Claude models. Everything is published so others can check it.</li>
+<li><strong>No specialist has confirmed the 114 yet.</strong> They were judged from the photographs by AI. If you read these scripts, please <a href="data/disagreements.csv">go through the list</a> and <a href="https://github.com/Not-Faizyab/scriptorium/issues">tell us where it’s wrong</a>.</li>
+<li><strong>We left out 15 candidate lines.</strong> Nine could not be isolated, two were ambiguous, and in four the page showed the edition’s word after all. If you count those four against the AI, the result is 62 of 66.</li>
+<li><strong>The test is small.</strong> It covers 42 pages and 62 lines, and many of the lines share a manuscript.</li>
+</ul>
+<p>The full method is in the <a href="https://github.com/Not-Faizyab/scriptorium/tree/main/scribe-test#readme">project notes</a>.</p>
+
+<h2>Test another model</h2>
+<p>Any vision model with an OpenAI-style API can take the test with <a href="https://github.com/Not-Faizyab/scriptorium/tree/main/scribe-test#test-your-own-model">one command</a>. Send us the output file and we’ll add it to the table.</p>
+</main>
+<footer>
+<p>By Syed Faizyab Mujtaba, Project Scriptorium, 2026. Manuscript strips and expert transcriptions come from OpenITI MAKHZAN and are shared under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. The wormhole page is courtesy of the Beinecke Rare Book &amp; Manuscript Library, Yale University. Printed editions are quoted from <a href="https://ganjoor.net">Ganjoor</a>.</p>
+</footer>
+<script>
+const Q=[
+ {i:121,a:'بالفصد',b:'بالعضد',g:'bloodletting',h:'the upper arm',t:'A medical manuscript from 1204, on treating someone who has recently been bled. The transcription has “the upper arm”.'},
+ {i:205,a:'هلاک',b:'ملاک',g:'destroyed',h:'a criterion',t:'“…destroyed him in that water”, from a book of wonders copied in 1525.'},
+ {i:169,a:'ساکنان',b:'ساقیان',g:'dwellers',h:'cupbearers',t:'Here the transcription has the famous line of Ḥāfiẓ, “cupbearers of Jamshīd’s feast”. The scribe wrote “dwellers”.'},
+ {i:99,a:'الفجر',b:'العجز',g:'dawn',h:'weakness',t:'North African script, about 1100, on when a fast begins: at “the rising of the dawn”.'},
+ {i:33,a:'قصر',b:'قصی',g:'palace',h:'remote',t:'“…seventy thousand palaces of ruby”, from a Persian book on the imams.'},
+ {i:192,a:'میسره',b:'میره',g:'Maysara, a name',h:'not a name here',t:'Maysara travelled with Muḥammad on a trading journey. The transcription lost a letter.'},
+ {i:8,a:'رمیده',b:'رسیده',g:'startled',h:'arrived',t:'Niẓāmī’s Laylī and Majnūn: “startled” is answered by “stilled” later in the line.'},
+ {i:173,x:1,a:'الزمان',b:'الذمان',g:'time, spelled correctly',h:'time, as misspelled by the scribe',t:'A Christian book in Kufic script, about 900. The scribe misspelled “time” and the experts kept it. AI quietly corrected it, which is a mistake in a transcription.'}];
+const $=x=>document.getElementById(x);let k=0,pts=0;
+function show(){const q=Q[k];$('n').textContent=`Word ${k+1} of ${Q.length}`;$('s').textContent=k?`${pts} right so far`:'';$('im').src=`img/q${q.i}.jpg`;$('im').alt=`Handwritten strip, word ${k+1}`;$('ask').hidden=false;$('say').innerHTML='';
+ const c=[[q.a,q.x?0:1,q.g,'AI: '],[q.b,q.x?1:0,q.h,'Published transcription: ']];if((q.i>>1)%2)c.reverse();$('o').innerHTML='';
+ c.forEach(([w,ok,g,who])=>{const b=document.createElement('button');b.className='opt';b.lang='ar';b.dir='rtl';b.textContent=w;b.dataset.ok=ok;b.dataset.g=who+g;b.onclick=()=>pick(ok);$('o').append(b)})}
+function pick(ok){const q=Q[k];pts+=ok;document.querySelectorAll('.opt').forEach(b=>{b.disabled=true;const y=b.dataset.ok==='1';b.classList.add(y?'page':'miss');const s=document.createElement('span');s.lang='en';s.dir='ltr';s.textContent=b.dataset.g;b.append(s)});
+ $('s').textContent=`${pts} right so far`;const last=k===Q.length-1;
+ $('say').innerHTML=`<p><strong>${ok?'You matched the page.':'The page seems to have the other one.'}</strong> ${q.t}</p>`;
+ const b=document.createElement('button');b.className='go';b.textContent=last?'See your score':'Next word';b.onclick=()=>{if(last)end();else{k++;show()}};$('say').append(b);b.focus({preventScroll:true})}
+function end(){$('n').textContent='Finished';$('s').textContent='';$('ask').hidden=true;$('o').innerHTML='';
+ $('say').innerHTML=`<p style="font:500 30px/1.2 var(--serif)">You matched the page on ${pts} of ${Q.length}.</p><p>The AI matched it on 7, the published transcription on 1. We picked these eight because they are clear, so they are not a fair sample.</p>`;
+ const txt=`I matched the page on ${pts} of ${Q.length} in The Scribe Test: AI and the experts disagree about eight handwritten words. Who’s right?`,u='https://project-scriptorium.netlify.app/scribe-test/';
+ const a=document.createElement('button');a.className='go';a.textContent='Share your score';a.onclick=async()=>{try{if(navigator.share)await navigator.share({text:txt,url:u});else{await navigator.clipboard.writeText(txt+' '+u);a.textContent='Copied'}}catch(e){}};
+ const r=document.createElement('button');r.className='ghost';r.textContent='Play again';r.onclick=()=>{k=pts=0;show()};$('say').append(a,r)}
+show();
+const N={opus:'Claude Opus 5.6',sonnet:'Claude Sonnet 5.6',haiku:'Claude Haiku 5.5',gemma:'Gemma 4 E4B (4-bit)',qwen:'Qwen3.5 4B (4-bit)',tesseract:'Tesseract (classic OCR)'};
+fetch('data/results.json').then(r=>r.json()).then(R=>{const f=x=>x.disagreement_pct==null?1e3:x.disagreement_pct;
+ $('t').innerHTML=Object.entries(R).sort((a,b)=>f(a[1])-f(b[1])).map(([m,r])=>`<tr><td>${N[m]||m}</td><td>${r.disagreement_pct==null?'not run':r.disagreement_pct+'%'+(r.complete?'':` (${r.pages_scored} pages)`)}</td><td>${r.variants?r.variants.scribe:'not run'}</td><td>${r.variants?r.variants.edition:'not run'}</td></tr>`).join('')}).catch(()=>{$('t').innerHTML='<tr><td colspan="4">The scores could not be loaded. They are in <a href="data/results.json">data/results.json</a>.</td></tr>'});
+</script>
+</body>
+</html>

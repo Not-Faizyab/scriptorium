@@ -1,0 +1,6 @@
+Each image is a strip cut from a handwritten Persian manuscript page. Transcribe the main line of handwriting exactly as written.
+- Copy what is on the page, letter by letter, right to left. If the line is split into columns, read across from right to left.
+- Do NOT correct, modernise or complete anything. If the scribe's wording differs from what you would expect, keep the scribe's wording.
+- Write [?] for a word you cannot read. Do not guess.
+- Ignore slivers of the lines above and below, and small notes between the lines.
+- Output only the transcription.

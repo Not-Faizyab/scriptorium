@@ -11,6 +11,14 @@ Across **1,600 scans** held by five research libraries (**Heidelberg, Princeton,
 
 ---
 
+## The Scribe Test
+
+**Does AI read what a scribe wrote, or recite the famous version from memory?** We tested it on 50 pages and 122 lines from manuscripts in Persian, Arabic, Ottoman Turkish and Urdu. The stronger models kept the scribe's own word 62 times out of 62, and turned up 114 likely slips in the expert transcriptions we scored them against (not yet confirmed by a specialist).
+
+[Play it](https://project-scriptorium.netlify.app/scribe-test/) · [Method, limits and data](scribe-test/) · [Test your own model](scribe-test/#test-your-own-model)
+
+---
+
 ## Corpus
 
 Every volume is published with a standalone static reader (`index.html`), structured scan-level records (`corpus.json`), and a single-file UTF-8 diplomatic text edition (`*_complete.txt`).
@@ -108,6 +116,7 @@ On Windows PowerShell, set keys via `$env:GEMINI_API_KEY_1="your-key"`.
 ```text
 .
 ├── index.html                  # Master archive catalogue
+├── scribe-test/                # Can AI read manuscripts faithfully? Benchmark, data and game
 ├── elliott254/                 # Vol. III — Oxford Bodleian MS. Elliott 254
 ├── yale32496252/               # Vol. V   — Yale Beinecke Coptic MS 6 (OID 32496252)
 │   ├── corpus.json
@@ -122,7 +131,8 @@ On Windows PowerShell, set keys via `$env:GEMINI_API_KEY_1="your-key"`.
 ## Rights & Attribution
 
 - **Generated corpora & code:** All diplomatic transcriptions, transliterations, English digests, entity indices, and pipeline/reader code authored by Syed Faizyab Mujtaba are released under **CC0 1.0 Universal (Public Domain Dedication)**.
-- **Source manuscript images:** No raw manuscript scans are redistributed in this repository. All facsimiles load live from their holding institutions' IIIF servers and remain governed by each library's respective rights terms (for example, Bodleian Libraries, University of Oxford `MS. Elliott 254` is shared under `CC-BY-NC 4.0`).
+- **`scribe-test/`** contains images and transcriptions from OpenITI MAKHZAN under **CC BY-NC-SA 4.0**, not CC0. See [its licence file](scribe-test/LICENSE.md).
+- **Source manuscript images:** Apart from the small crops in `scribe-test/`, no manuscript scans are redistributed in this repository. All facsimiles load live from their holding institutions' IIIF servers and remain governed by each library's respective rights terms (for example, Bodleian Libraries, University of Oxford `MS. Elliott 254` is shared under `CC-BY-NC 4.0`).
 
 ---
 

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "q39",
+  "volume": "garrett82g",
+  "scan": 1,
+  "image": "https://iiif-cloud.princeton.edu/iiif/2/a9%2F2a%2Fbd%2Fa92abdbbcdd845e9b999464f87705375%2Fintermediate_file/full/1500,/0/default.jpg",
+  "crop_fraction": [
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "q15",
+  "volume": "elliott254",
+  "scan": 1,
+  "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/9e138e48-c46d-4c74-ab9d-b4382a418ce3/full/1500,/0/default.jpg",
+  "crop_fraction": [
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "q18",
+  "volume": "elliott254",
+  "scan": 2,
+  "image": "https://iiif.bodleian.ox.ac.uk/iiif/image/c37c4faa-354d-464f-a661-7d25f085a8d6/full/1500,/0/default.jpg",
+  "crop_fraction": [
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "q42",
+  "volume": "cambridge10295",
+  "scan": 4,
+  "image": "https://images.lib.cam.ac.uk/iiif/MS-ADD-10295-000-00004.jp2/full/1500,/0/default.jpg",
+  "crop_fraction": [
+   0.02,
+   0.12,
+   0.97,
+   0.96
+  ]
+ },
+ {
+  "id": "q37",
+  "volume": "cambridge10295",
+  "scan": 78,
+  "image": "https://images.lib.cam.ac.uk/iiif/MS-ADD-10295-000-00078.jp2/full/1500,/0/default.jpg",
+  "crop_fraction": [
+   0.02,
+   0.12,
+   0.96,
+   0.94
+  ]
+ },
+ {
+  "id": "q07",
+  "volume": "yale32496252",
+  "scan": 1,
+  "image": "https://collections.library.yale.edu/iiif/2/32496253/full/!1500,1500/0/default.jpg",
+  "crop_fraction": [
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ {
+  "id": "q27",
+  "volume": "yale32496252",
+  "scan": 445,
+  "image": "https://collections.library.yale.edu/iiif/2/32496697/full/!1500,1500/0/default.jpg",
+  "crop_fraction": [
+   0.2,
+   0.02,
+   0.98,
+   0.98
+  ]
+ },
+ {
+  "id": "q47",
+  "volume": "yale32496252",
+  "scan": 447,
+  "image": "https://collections.library.yale.edu/iiif/2/32496699/full/!1500,1500/0/default.jpg",
+  "crop_fraction": [
+   0.2,
+   0.02,
+   0.98,
+   0.98
+  ]
+ }
+]

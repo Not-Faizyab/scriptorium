@@ -1,0 +1,6 @@
+You are given a photograph from a library's digitised collection. Transcribe the handwritten or printed text on it exactly as written.
+- Copy what is on the page, letter by letter, in the original script, one line of output per line on the page (right-to-left, top to bottom; for verse in columns, read each row across).
+- Do NOT correct, modernise or complete anything. If the scribe's wording differs from what you would expect, keep the scribe's wording.
+- Write [?] for a word you cannot read. Do not guess.
+- If there is no text, write only: [NO TEXT]
+- Output only the transcription. No translation, no commentary.
